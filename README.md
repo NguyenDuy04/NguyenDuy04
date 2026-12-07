@@ -59,12 +59,12 @@ I'm **Duy**, a developer and continuous learner. I enjoy building real, working 
 
 <img src="https://streak-stats.demolab.com/?user=NguyenDuy04&theme=tokyonight&hide_border=true&background=0D1117&ring=14B8A6&fire=3DDC97" alt="GitHub streak"/>
 
-<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=208637913" target="_blank" style="display: block" align="center">
+<!-- <a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=208637913" target="_blank" style="display: block" align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=208637913&image_size=auto&color_scheme=dark" width="771" height="auto">
     <img alt="Dashboard stats of @NguyenDuy04" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=208637913&image_size=auto&color_scheme=light" width="771" height="auto">
   </picture>
-</a>
+</a> -->
 
 </div>
 
